@@ -19,5 +19,3 @@ Welcome to the literature-review wiki!
 ##### Measuring Performance
 ##### Measuring Coverage
 ##### Predicting Performance and Coverage
-
-
