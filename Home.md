@@ -7,6 +7,7 @@ Welcome to the literature-review wiki!
 - [[DakNet: Rethinking Connectivity in Developing Nations|first-pass-daknet]]
 - [[Design and implementation of the KioskNet system|first-pass-kiosknet]]
 #### 2.1. TV Whitespace
+- [[The First Worldwide Wireless Standard based on Cognitive Radios|first-pass-cognitive-radios]]
 #### 2.2. Cellular Networks
 ##### 2.2.1. 2G
 ##### 2.2.2. 3G
