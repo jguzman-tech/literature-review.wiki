@@ -2,20 +2,20 @@ Welcome to the literature-review wiki!
 
 # First Pass Notes
 ## Computer Networks
-### Foundations of Computer Networks
-### Last mile wireless networks
+### 1. Foundations of Computer Networks
+### 2. Last mile wireless networks
 - [[DakNet: Rethinking Connectivity in Developing Nations|first-pass-daknet]]
 - [[Design and implementation of the KioskNet system|first-pass-kiosknet]]
-#### TV Whitespace
-#### Cellular Networks
-##### 2G
-##### 3G
-##### 4G
-##### 4G LTE
-##### 5G Evolution
-##### 5G
-#### Wi-Fi
-#### Wireless and Mobile Measurements
-##### Measuring Performance
-##### Measuring Coverage
-##### Predicting Performance and Coverage
+#### 2.1. TV Whitespace
+#### 2.2. Cellular Networks
+##### 2.2.1. 2G
+##### 2.2.2. 3G
+##### 2.2.3. 4G
+##### 2.2.4. 4G LTE
+##### 2.2.5. 5G Evolution
+##### 2.2.6. 5G
+#### 2.3. Wi-Fi
+#### 2.4. Wireless and Mobile Measurements
+##### 2.4.1. Measuring Performance
+##### 2.4.2. Measuring Coverage
+##### 2.4.3. Predicting Performance and Coverage
