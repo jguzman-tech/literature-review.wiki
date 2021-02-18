@@ -8,6 +8,7 @@ Welcome to the literature-review wiki!
 - [[The First Worldwide Wireless Standard based on Cognitive Radios|first-pass-cognitive-radios]]
 #### 2.2. Cellular Networks
 ##### 2.2.1. 2G
+- [[Local, Sustainable, Small-Scale Cellular Networks|first-pass-sustainable-small-scale-networks]]
 ##### 2.2.2. 3G
 ##### 2.2.3. 4G
 ##### 2.2.4. 4G LTE
