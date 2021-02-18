@@ -4,8 +4,6 @@ Welcome to the literature-review wiki!
 ## Computer Networks
 ### 1. Foundations of Computer Networks
 ### 2. Last mile wireless networks
-- [[DakNet: Rethinking Connectivity in Developing Nations|first-pass-daknet]]
-- [[Design and implementation of the KioskNet system|first-pass-kiosknet]]
 #### 2.1. TV Whitespace
 - [[The First Worldwide Wireless Standard based on Cognitive Radios|first-pass-cognitive-radios]]
 #### 2.2. Cellular Networks
@@ -20,3 +18,9 @@ Welcome to the literature-review wiki!
 ##### 2.4.1. Measuring Performance
 ##### 2.4.2. Measuring Coverage
 ##### 2.4.3. Predicting Performance and Coverage
+#### 2.5. Rural Networks
+- [[DakNet: Rethinking Connectivity in Developing Nations|first-pass-daknet]]
+- [[Design and implementation of the KioskNet system|first-pass-kiosknet]]
+- [[Kwiizya: local cellular network services in remote areas|first-pass-kwiizya]]
+- [[Expanding Rural Cellular Networks with Virtual Coverage|first-pass-virtual-coverage]]
+- [[A Delay-Tolerant Network Architecture for Challenged Internets|first-pass-delay-tolerant-network]]
