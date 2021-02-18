@@ -24,7 +24,7 @@ Welcome to the literature-review wiki!
 - [[Kwiizya: local cellular network services in remote areas|first-pass-kwiizya]]
 - [[Expanding Rural Cellular Networks with Virtual Coverage|first-pass-virtual-coverage]]
 - [[A Delay-Tolerant Network Architecture for Challenged Internets|first-pass-delay-tolerant-network]]
-- [[The Pilot Deployment of A Low Cost, Low Power Gateway To Extend Cellular
+- [[The Pilot Deployment of A Low Cost Low Power Gateway To Extend Cellular
   Coverage In Developing Regions|first-pass-low-power-gateway]]
 - [[Long Distance Wireless Mesh Network Planning: Problem Formulation and Solution|first-pass-mesh-network-planning]]
 - [[Low-Infrastructure Methods to Improve Internet Access for Mobile Users in Emerging Regions|first-pass-low-infrastructure-methods]]
