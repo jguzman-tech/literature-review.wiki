@@ -21,4 +21,5 @@ The assumptions seem valid.
 This paper gives several methods of reducing cost in planning a network, and
 comes up with an algorithm.
 ## Clarity
-The paper is written clearly.
+Abstract doesn't seem clear, no details given on how their algorithm works until
+you read the rest of the paper.
