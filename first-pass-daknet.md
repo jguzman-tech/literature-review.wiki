@@ -1,7 +1,7 @@
 # DakNet: Rethinking Connectivity in Developing Nations
 Authors: A. Pentland, R. Fletcher, and A. Hasson  
 Publication Year: 2004  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/TR-565.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/TR-565.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/TR-565.pdf)
 # First Pass Information
 ## Category
 This is a report that is formatted like an article. It attempts to inform the

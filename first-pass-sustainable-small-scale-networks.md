@@ -1,7 +1,7 @@
 # Local, Sustainable, Small-Scale Cellular Networks
 Authors: Kurtis Heimerl, Shaddi Hasan, Kashif Ali, Eric Brewer, and Tapan Parikh  
 Publication Year: 2013  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/2516604.2516616.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/2516604.2516616.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/2516604.2516616.pdf)
 # First Pass Information
 ## Category
 This paper proposes a strategy for creating local networks run by a community,

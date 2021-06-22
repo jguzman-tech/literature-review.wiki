@@ -1,7 +1,7 @@
 # Kwiizya: local cellular network services in remote areas
 Authors: Mariya Zheleva, Arghyadip Paul, David L. Johnson and Elizabeth Belding  
 Publication Year: 2013  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/2462456.2464458.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/2462456.2464458.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/2462456.2464458.pdf)
 # First Pass Information
 ## Category
 This is a report on the efficacy of Kwiizya during an "in-situ" trial.

@@ -1,7 +1,7 @@
 # Expanding Rural Cellular Networks with Virtual Coverage
 Authors: Kurtis Heimerl, Kashif Ali, Joshua Blumenstock, Brian Gawalt, and Eric Brewer  
 Publication Year: 2013  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/nsdi13-final182.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/nsdi13-final182.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/nsdi13-final182.pdf)
 # First Pass Information
 ## Category
 Implementation and evaluation of a GSM cellular network with virtual coverage.

@@ -1,7 +1,7 @@
 # The Pilot Deployment of A Low Cost, Low Power Gateway To Extend Cellular Coverage In Developing Regions
 Authors: Vijay Gabale, Ramesh Gopalakrishnan, and Bhaskaran Raman  
 Publication Year: 2011  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/1999927.1999935.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/1999927.1999935.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/1999927.1999935.pdf)
 # First Pass Information
 ## Category
 Paper discusses the development (hardware and software) of a new gateway node.

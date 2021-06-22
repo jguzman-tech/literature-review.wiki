@@ -1,7 +1,7 @@
 # Long Distance Wireless Mesh Network Planning: Problem Formulation and Solution
 Authors: Sayandeep Sen and Bhaskaran Raman  
 Publication Year: 2007  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/1242572.1242693.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/1242572.1242693.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/1242572.1242693.pdf)
 # First Pass Information
 ## Category
 This paper proposes a strategy for reducing cost in mesh network planning.

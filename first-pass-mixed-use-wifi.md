@@ -1,7 +1,7 @@
 # Analysis of a Mixed-Use Urban WiFi Network: When Metropolitan becomes Neapolitan
 Authors: Mikhail Afanasyev, Tsuwei Chen, Geoffrey M. Voelker, and Alex C. Snoeren  
 Publication Year: 2008  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/1452520.1452531.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/1452520.1452531.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/1452520.1452531.pdf)
 # First Pass Information
 ## Category
 This is a standard article, part of the Proceedings of an ACM journal. The

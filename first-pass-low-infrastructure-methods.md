@@ -1,7 +1,7 @@
 # Low-Infrastructure Methods to Improve Internet Access for Mobile Users in Emerging Regions
 Authors:  Sibren Isaacman and Margaret Martonosi  
 Publication Year: 2011  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/1963192.1963361.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/1963192.1963361.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/1963192.1963361.pdf)
 # First Pass Information
 ## Category
 Paper studies the performance of networks that use C-LINK and DTN.

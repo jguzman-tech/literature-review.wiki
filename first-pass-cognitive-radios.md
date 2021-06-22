@@ -1,7 +1,7 @@
 # The First Worldwide Wireless Standard based on Cognitive Radios 
 Authors: Carlos Cordeiro, Kiran Challapali, Dagnachew Birru, and Sai Shankar N*  
 Publication Year: 2005  
-Location of Full PDF on Monsoon: /scratch/jfg95/papers/01542649.pdf
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/01542649.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/01542649.pdf)
 # First Pass Information
 ## Category
 This paper introduces a new LAN protocol that uses cognitive radios.

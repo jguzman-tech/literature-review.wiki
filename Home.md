@@ -16,14 +16,14 @@ Welcome to the literature-review wiki!
 - The First Worldwide Wireless Standard based on Cognitive Radios [[first-pass|first-pass-cognitive-radios]]
 ### Mobile
 #### Ad Hoc
-- DakNet: Rethinking Connectivity in Developing Nations [[first-pass|first-pass-daknet]]
+#### Delay Tolerant Networks
+- A Delay-Tolerant Network Architecture for Challenged Internets [[first-pass|first-pass-delay-tolerant-network]]
+- Low-Infrastructure Methods to Improve Internet Access for Mobile Users in Emerging Regions [[first-pass|first-pass-low-infrastructure-methods]]
 - Design and implementation of the KioskNet system [[first-pass|first-pass-kiosknet]]
-- Kwiizya: local cellular network services in remote areas [[first-pass|first-pass-kwiizya]]
 #### Alternative Mobile Networks
 - Expanding Rural Cellular Networks with Virtual Coverage [[first-pass|first-pass-virtual-coverage]]
-- A Delay-Tolerant Network Architecture for Challenged Internets [[first-pass|first-pass-delay-tolerant-network]]
-- The Pilot Deployment of A Low Cost, Low Power Gateway To Extend Cellular Coverage In Developing Regions[[first-pass|first-pass-low-power-gateway]]
-- Low-Infrastructure Methods to Improve Internet Access for Mobile Users in Emerging Regions [[first-pass|first-pass-low-infrastructure-methods]]
+- The Pilot Deployment of A Low Cost, Low Power Gateway To Extend Cellular Coverage In Developing Regions [[first-pass|first-pass-low-power-gateway]]
+- DakNet: Rethinking Connectivity in Developing Nations [[first-pass|first-pass-daknet]]
 #### Cellular
 ##### 2G
 - Local, Sustainable, Small-Scale Cellular Networks [[first-pass|first-pass-sustainable-small-scale-networks]]
@@ -33,4 +33,5 @@ Welcome to the literature-review wiki!
 ## Wireless Network Measurement and Characterization
 ### Fixed
 ### Mobile
+- Kwiizya: local cellular network services in remote areas [[first-pass|first-pass-kwiizya]]
 ## Data Science Approaches to Network Characterization
