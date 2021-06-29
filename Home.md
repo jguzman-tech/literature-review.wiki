@@ -32,6 +32,16 @@ Welcome to the literature-review wiki!
 ##### 5G
 ## Wireless Network Measurement and Characterization
 ### Fixed
+- Packet Loss Characterization in WiFi-based Long Distance Networks [[first-pass|first-pass-sheth-2007]]
 ### Mobile
 - Kwiizya: local cellular network services in remote areas [[first-pass|first-pass-kwiizya]]
+- Helping the Lone Operator in the Vast Frontier [[first-pass|first-pass-lone-operator]]
+- Network Measurement and Systems for Resource-Constrained Environments [[first-pass|first-pass-schmitt-dissertation]]
+- Internet Access for All: Assessing a Crowdsourced Web Proxy Service in a Community Network [[first-pass|first-pass-dimogerontakis-2017]]
+- Measuring Web Quality of Experience in Cellular Networks [[first-pass|first-pass-asrese-2019]]
+- Characterizing and Improving the Reliability of Broadband Internet Access [[first-pass|first-pass-bischof-2018]]
+### Nonspecific
+- Narrowing the gap between QoS metrics and Web QoE using Above-the-fold metrics [[first-pass|first-pass-hora-2018]]
+- Measuring Internet Speed: Current Challenges and Future Recommendations [[first-pass|first-pass-feamster-2019]]
 ## Data Science Approaches to Network Characterization
+- Video Stream Quality Impacts Viewer Behavior: Inferring Causality Using Quasi-Experimental Designs [[first-pass|first-pass-video-stream-quality]] [[second-pass|second-pass-video-stream-quality]]
