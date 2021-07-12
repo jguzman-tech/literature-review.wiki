@@ -35,7 +35,7 @@ Welcome to the literature-review wiki!
 - Packet Loss Characterization in WiFi-based Long Distance Networks [[first-pass|first-pass-sheth-2007]]
 ### Mobile
 - Kwiizya: local cellular network services in remote areas [[first-pass|first-pass-kwiizya]]
-- Helping the Lone Operator in the Vast Frontier [[first-pass|first-pass-lone-operator]]
+- Helping the Lone Operator in the Vast Frontier [[first-pass|first-pass-lone-operator]] [[second-pass|second-pass-lone-operator]]
 - Network Measurement and Systems for Resource-Constrained Environments [[first-pass|first-pass-schmitt-dissertation]]
 - Internet Access for All: Assessing a Crowdsourced Web Proxy Service in a Community Network [[first-pass|first-pass-dimogerontakis-2017]]
 - Measuring Web Quality of Experience in Cellular Networks [[first-pass|first-pass-asrese-2019]]

@@ -1,4 +1,4 @@
-# <TITLE>
+# Video Stream Quality Impacts Viewer Behavior: Inferring Causality Using Quasi-Experimental Designs
 Authors: S. Shunmuga Krishnan and Ramesh K. Sitaraman  
 Publication Year: 2013  
 Location of Full PDF on Monsoon: [/scratch/jfg95/papers/<filename>](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/<filename>)
