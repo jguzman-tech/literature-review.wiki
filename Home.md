@@ -14,7 +14,12 @@ Welcome to the literature-review wiki!
 - Analysis of a Mixed-Use Urban WiFi Network: When Metropolitan becomes Neapolitan [[first-pass|first-pass-mixed-use-wifi]]
 ##### TVWS
 - The First Worldwide Wireless Standard based on Cognitive Radios [[first-pass|first-pass-cognitive-radios]]
+- White Space Networking with Wi-Fi like Connectivity [[first-pass|first-pass-bahl-2009]]
+### Long-Range Wi-Fi
+- WiLDNet: Design and Implementation of High Performance WiFi Based Long Distance Networks [[first-pass|first-pass-patra-2007]] [[second-pass|second-pass-patra-2007]]
 ### Mobile
+### General
+- The Challenges of Mobile Computing [[first-pass|first-pass-forman-1994]]
 #### Ad Hoc
 #### Delay Tolerant Networks
 - A Delay-Tolerant Network Architecture for Challenged Internets [[first-pass|first-pass-delay-tolerant-network]]

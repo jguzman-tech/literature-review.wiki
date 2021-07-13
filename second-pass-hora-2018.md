@@ -15,5 +15,7 @@ DOM - JavaScript DOM parsing time
 VisualComplete - Time for browser to display full page
 
 After-The-Fold (ATF) time was defined by google as the time it takes to render the visible part of the web page in a browser. Which is more complex to measure.
+
+<INCOMPLETE>
 ## Further Reading
 The authors provide a link to their chrome plugin [here](https://github.com/TeamRossi/ATF). They mention a paper by [Gao et al](https://dl.acm.org/doi/abs/10.1145/3098603.3098606) as important because it tries to use machine learning to predict user A/B test scores.
