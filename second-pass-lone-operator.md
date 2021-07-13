@@ -66,7 +66,7 @@ planning: problem formulation and solution. In Proceedings
 of the 16th international conference on World Wide Web,
 pages 893-902. ACM, 2007.
 
-The above should be a good read too, it's actually already in your list, but you've only done a first pass so far on it.
+The above should be a good read, it's actually already in your list, but you've only done a first pass so far on it.
 
 The authors cite these two papers as presenting alternative planning models (should be great future reads):
 

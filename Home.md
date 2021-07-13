@@ -10,7 +10,7 @@ Welcome to the literature-review wiki!
 ##### Wi-Fi
 #### WAN
 ##### Point-to-Point wireless mesh
-- Long Distance Wireless Mesh Network Planning: Problem Formulation and Solution [[first-pass|first-pass-mesh-network-planning]]
+- Long Distance Wireless Mesh Network Planning: Problem Formulation and Solution [[first-pass|first-pass-mesh-network-planning]] [[second-pass|second-pass-mesh-network-planning]]
 - Analysis of a Mixed-Use Urban WiFi Network: When Metropolitan becomes Neapolitan [[first-pass|first-pass-mixed-use-wifi]]
 ##### TVWS
 - The First Worldwide Wireless Standard based on Cognitive Radios [[first-pass|first-pass-cognitive-radios]]
