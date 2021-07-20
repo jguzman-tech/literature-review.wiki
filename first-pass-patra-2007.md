@@ -1,7 +1,7 @@
 # WiLDNet: Design and Implementation of High Performance WiFi Based Long Distance Networks
 Authors: Rabin Patra, Sergiu Nedevschi, Sonesh Surana, Anmol Sheth, Lakshminarayanan Subramanian, Eric Brewer  
 Publication Year: 2007  
-Location of Full PDF on Monsoon: [/scratch/jfg95/papers/wildnet.html](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/wildnet.html)
+Location of Full PDF on Monsoon: [/scratch/jfg95/papers/wildnet.pdf](https://ondemand.hpc.nau.edu/pun/sys/files/fs/scratch/jfg95/papers/wildnet.pdf)
 # First Pass Information
 ## Category
 This is a is a standard journal article. They evaluate a network prototype.

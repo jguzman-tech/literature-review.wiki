@@ -46,7 +46,8 @@ Welcome to the literature-review wiki!
 - Measuring Web Quality of Experience in Cellular Networks [[first-pass|first-pass-asrese-2019]]
 - Characterizing and Improving the Reliability of Broadband Internet Access [[first-pass|first-pass-bischof-2018]]
 ### Nonspecific
-- Narrowing the gap between QoS metrics and Web QoE using Above-the-fold metrics [[first-pass|first-pass-hora-2018]]
+- Narrowing the gap between QoS metrics and Web QoE using Above-the-fold metrics [[first-pass|first-pass-hora-2018]] [[second-pass|second-pass-hora-2018]]
 - Measuring Internet Speed: Current Challenges and Future Recommendations [[first-pass|first-pass-feamster-2019]]
 ## Data Science Approaches to Network Characterization
 - Video Stream Quality Impacts Viewer Behavior: Inferring Causality Using Quasi-Experimental Designs [[first-pass|first-pass-video-stream-quality]] [[second-pass|second-pass-video-stream-quality]]
+- There’s No Such Thing as the Perfect Map: Quantifying Bias in Spatial Crowd-sourcing Datasets [[first-pass|first-pass-quattrone-2015]] [[second-pass|second-pass-quattrone-2015]]
